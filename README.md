@@ -10,7 +10,6 @@ This project uses an LPC2129 (ARM7) microcontroller with two IR sensors, a servo
 flowchart LR
     IR1["IR Sensor 1<br/>(Vehicle arrival)"] --> MCU
     IR2["IR Sensor 2<br/>(Vehicle exit)"] --> MCU
-    PWR["Power supply<br/>(3.3 V / 5 V)"] --> MCU
 
     MCU["<b>LPC2129</b><br/>ARM7<br/>Microcontroller"]
 
